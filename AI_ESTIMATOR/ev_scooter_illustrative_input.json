@@ -1,0 +1,31 @@
+{
+  "set_name": "Electric scooters (reusability test) - ILLUSTRATIVE",
+  "data_status": "ILLUSTRATIVE (synthetic placeholder inputs - not market data)",
+  "_warning": "Every vol_lo, vol_hi and trends value in this file is a made-up placeholder chosen to exercise the pipeline.",
+  "questions": [
+    {"id": "E1", "question": "Which is the best electric scooter in India?", "intent": "informational", "sources": ["SYNTHETIC placeholder"],
+     "groups": [
+       {"query": "best electric scooter in india", "vol_lo": 10000, "vol_hi": 100000, "trends": 1.00},
+       {"query": "best electric scooter india", "vol_lo": 10000, "vol_hi": 100000, "trends": 1.00},
+       {"query": "top electric scooters in india", "vol_lo": 1000, "vol_hi": 10000, "trends": 0.20}
+     ]},
+    {"id": "E2", "question": "Is Ather better than Ola Electric?", "intent": "brand_comparison", "sources": ["SYNTHETIC placeholder"],
+     "groups": [
+       {"query": "ather vs ola", "vol_lo": 10000, "vol_hi": 100000, "trends": 0.45},
+       {"query": "ather vs ola range", "vol_lo": 1000, "vol_hi": 10000}
+     ]},
+    {"id": "E3", "question": "Which electric scooter has the longest range?", "intent": "informational", "sources": ["SYNTHETIC placeholder"],
+     "groups": [
+       {"query": "longest range electric scooter", "vol_lo": 1000, "vol_hi": 10000, "trends": 0.18},
+       {"query": "ather vs ola range", "vol_lo": 1000, "vol_hi": 10000}
+     ]},
+    {"id": "E4", "question": "How much does it cost to charge an electric scooter?", "intent": "informational", "sources": [],
+     "groups": [
+       {"query": "electric scooter charging cost"}
+     ]},
+    {"id": "E5", "question": "Where is the nearest Ola Electric showroom?", "intent": "navigational", "sources": ["SYNTHETIC placeholder"],
+     "groups": [
+       {"query": "ola electric showroom near me", "vol_lo": 100000, "vol_hi": 1000000, "trends": 6.0}
+     ]}
+  ]
+}

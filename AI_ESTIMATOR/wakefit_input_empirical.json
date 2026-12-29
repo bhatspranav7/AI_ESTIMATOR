@@ -1,0 +1,67 @@
+{
+ "set_name": "Wakefit - broad-match cluster terms (headline)",
+ "data_status": "EMPIRICAL (observed Google Trends, India)",
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "Which is the best mattress in India?",
+   "intent": "informational",
+   "groups": [
+    {
+     "query": "best mattress india",
+     "trends": 51.39622641509434,
+     "trends_sigma": 0.15149411645594457
+    }
+   ],
+   "sources": [
+    "Google Trends, India, web search, 12 months to 27 Dec 2026, retrieved 29 Dec 2026"
+   ]
+  },
+  {
+   "id": "Q2",
+   "question": "Which mattress is good for back pain?",
+   "intent": "informational",
+   "groups": [
+    {
+     "query": "mattress back pain",
+     "trends": 27.79245283018868,
+     "trends_sigma": 0.10230799398618061
+    }
+   ],
+   "sources": [
+    "Google Trends, India, web search, 12 months to 27 Dec 2026, retrieved 29 Dec 2026"
+   ]
+  },
+  {
+   "id": "Q3",
+   "question": "Is Wakefit better than Sleepwell?",
+   "intent": "brand_comparison",
+   "groups": [
+    {
+     "query": "wakefit sleepwell",
+     "trends": 9.50943396226415,
+     "trends_sigma": 0.11105036664938905
+    }
+   ],
+   "sources": [
+    "Google Trends, India, web search, 12 months to 27 Dec 2026, retrieved 29 Dec 2026"
+   ],
+   "confidence_cap": "Low",
+   "cap_reason": "share is 10.7% on broad-match terms but 0.4% on exact phrases"
+  },
+  {
+   "id": "Q4",
+   "question": "Which mattress should I buy under Rs 20,000?",
+   "intent": "constraint_based",
+   "groups": [
+    {
+     "query": "mattress under 20000",
+     "trends_lod": 0.5
+    }
+   ],
+   "sources": [
+    "Google Trends, India, web search, 12 months to 27 Dec 2026, retrieved 29 Dec 2026"
+   ]
+  }
+ ]
+}
